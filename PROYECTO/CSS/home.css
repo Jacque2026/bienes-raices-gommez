@@ -32,9 +32,8 @@ body {
   /* Coloca tu foto en la carpeta img/ con este nombre.
      El degradado sirve de respaldo si la imagen no carga. */
   background-color: #6f93d4;
-  background-image:
-    url("https://i.ibb.co/SD7FFqDC/casaportada.jpg"),
-    linear-gradient(180deg, #7fa3e0 0%, #cfdcf2 45%, #4fb3cf 100%);
+  background-image: url("../img/depart2.jpg");
+    
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
