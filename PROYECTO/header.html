@@ -31,10 +31,18 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
       <img src="https://i.ibb.co/m59snyMq/LOGOGOMMEZ2.png" width="300" height="150"> 
     </a>
     </div>
-
+<!-- BOTÓN MENÚ HAMBURGUESA -->
+<button type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="menu-principal">
+    &#9776;
+</button>
     <!-- MENÚ DE NAVEGACIÓN (enlaces de texto) -->
-    <nav class="header__nav">
-      <a href="#" id="abrir-servicios" class="header__link header__link--servicios">Servicios</a>
+     <nav class="header__nav" id="menu-principal">
+          <a href="#" id="abrir-servicios" class="header__link header__link--servicios">Servicios</a>
       <a href="#" id="abrir-buscado">Lo Más buscado</a>
       <a href="#nosotros"  class="header__link header__link--nosotros" id="abrir-nosotros">Nosotros</a>
       <a href="#" id="abrir-contacto" class="header__link header__link--contacto">Contacto</a>

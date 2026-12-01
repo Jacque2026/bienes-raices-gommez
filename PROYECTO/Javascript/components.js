@@ -6,6 +6,7 @@ document.getElementById("header").innerHTML = datos;
         activarVentanaServicios();
         activarVentanaContacto();
         activarVentanaBuscado();
+        activarMenuHamburguesa();
     });
 
 fetch("footer.html")
@@ -140,4 +141,24 @@ function activarVentanaBuscado() {
       boton.focus();
     }
   });
+}
+// MENU HAMBURGUESA RESPONSIVE
+
+/* MENÚ HAMBURGUESA */
+
+function activarMenuHamburguesa() {
+    const boton = document.getElementById("menu-toggle");
+    const menu = document.getElementById("menu-principal");
+
+    if (!boton || !menu) return;
+
+    boton.addEventListener("click", function () {
+        const abierto = menu.classList.toggle("activo");
+
+        boton.setAttribute("aria-expanded", abierto);
+        boton.setAttribute("aria-label",
+            abierto ? "Cerrar menú" : "Abrir menú");
+
+        boton.innerHTML = abierto ? "&times;" : "&#9776;";
+    });
 }

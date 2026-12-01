@@ -102,18 +102,62 @@ body {
   }
 }
 
-@media (max-width: 600px) {
-  :root {
-    --margen-lateral: 24px;
-  }
+@media (max-width: 768px) {
 
-  .hero {
-    padding-top: 60px;
-  }
+    :root {
+        --margen-lateral: 20px;
+    }
 
-  .categorias {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-  }
+    .hero {
+        min-height: auto;
+        padding: 0 20px 30px;
+        background-image: none;
+        background-color: #f5f3ed;
+        gap: 25px;
+    }
+
+    .hero::before {
+        content: "";
+        display: block;
+        width: calc(100% + 40px);
+        margin-left: -20px;
+        aspect-ratio: 3 / 2;
+        background-image: url("../img/depart2.jpg");
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .hero__contenido {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero__titulo {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .hero__texto {
+        font-size: 16px;
+        color: #444444;
+        line-height: 1.5;
+    }
+
+    .categorias {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .categorias__enlace {
+        display: block;
+        font-size: 20px;
+        text-align: center;
+        background-color: #52796f;
+        color: white;
+        padding: 15px;
+        border-radius: 8px;
+    }
 }

@@ -518,3 +518,85 @@ body {
     grid-template-columns: 1fr;
   }
 }
+/* MENU HAMBURGUESA RESPONSIVE */
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        height: auto;
+        min-height: 0;
+        padding: 12px 15px;
+        gap: 10px;
+    }
+
+    .header__logo {
+        flex: 0 0 75px;
+        width: 75px;
+        height: 75px;
+        margin: 0;
+        order: 1;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: transparent;
+        border: none;
+        color: #52796f;
+        font-size: 32px;
+        cursor: pointer;
+        order: 3;
+    }
+
+    .header__icons {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin: 0;
+        order: 2;
+    }
+
+    .header__icons .icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .header__icons .icon i {
+        font-size: 18px;
+    }
+
+    .header__nav {
+        display: none;
+        flex: 0 0 100%;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        margin: 0;
+        padding: 15px 0;
+        order: 4;
+    }
+
+    .header__nav.activo {
+        display: flex;
+    }
+
+    .header__nav a {
+        font-size: 18px;
+        color: #52796f;
+        text-decoration: none;
+        margin: 0;
+    }
+
+    .carrito-icono {
+        margin: 0;
+    }
+}
