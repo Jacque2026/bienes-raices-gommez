@@ -600,3 +600,78 @@ body {
         margin: 0;
     }
 }
+/* FORMULARIO DE CONTACTO GOMMEZ */
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+    margin: 20px 0;
+}
+
+.formulario-contacto h3 {
+    text-align: center;
+    color: #557b65;
+    margin-bottom: 10px;
+}
+
+.formulario-contacto label {
+    color: #406b58;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.formulario-contacto input,
+.formulario-contacto select,
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b5c9bf;
+    border-radius: 8px;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.formulario-contacto textarea {
+    resize: vertical;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto select:focus,
+.formulario-contacto textarea:focus {
+    outline: 2px solid #6f9f91;
+    border-color: #557b65;
+}
+
+.formulario-contacto button {
+    background-color: #557b65;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.formulario-contacto button:hover {
+    background-color: #406b58;
+}
+
+#estado-formulario {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .modal-contacto__contenido {
+        padding: 25px 20px;
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+}

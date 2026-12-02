@@ -7,6 +7,7 @@ document.getElementById("header").innerHTML = datos;
         activarVentanaContacto();
         activarVentanaBuscado();
         activarMenuHamburguesa();
+        activarFormularioContacto();
     });
 
 fetch("footer.html")
@@ -161,4 +162,49 @@ function activarMenuHamburguesa() {
 
         boton.innerHTML = abierto ? "&times;" : "&#9776;";
     });
+}
+/* CONEXIÓN CON GOOGLE SHEETS */
+
+function activarFormularioContacto() {
+
+    const formulario = document.getElementById("formulario-contacto");
+    const estado = document.getElementById("estado-formulario");
+
+    if (!formulario || !estado) return;
+
+    const url = "https://script.google.com/macros/s/AKfycbxltmPqgjL_dPYZ3vwbblsURl0kctBfy6cf8l4sw6LJ30dVD92oQH5zLal-QHEKqAHz/exec";
+
+    formulario.addEventListener("submit", async function(e) {
+
+        e.preventDefault();
+
+        const boton = formulario.querySelector('button[type="submit"]');
+
+        boton.disabled = true;
+        estado.textContent = "Enviando solicitud...";
+        estado.style.color = "#557b65";
+
+        try {
+
+            await fetch(url, {
+                method: "POST",
+                mode: "no-cors",
+                body: new FormData(formulario)
+            });
+
+            estado.textContent = "Solicitud enviada. Pendiente de confirmación.";
+
+        } catch (error) {
+
+            estado.textContent = "Error al enviar. Intenta nuevamente.";
+            estado.style.color = "red";
+
+        } finally {
+
+            boton.disabled = false;
+
+        }
+
+    });
+
 }
